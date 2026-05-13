@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Health - Medical Report Analyzer
 
 A web application that allows users to upload medical files (PDF, DOCX, TXT, images) and receive AI-powered explanations of their medical reports.
@@ -96,3 +97,6 @@ The application will start on `http://localhost:5000`
 - **OCR:** Tesseract
 - **File Processing:** PyPDF2, python-docx, Pillow
 
+=======
+# mediguide-ai
+>>>>>>> b6522af49e1aea671e797c89966e9600fa9fee9e
